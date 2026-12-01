@@ -1,4 +1,135 @@
 {
+  "1": {
+    "name": "Load Dataset, Gender Distribution and Performance Metrics",
+    "description": "Load dataset, analyze gender distribution across departments with countplots, and compute classification performance metrics.",
+    "category": "Data Analysis",
+    "language": "python",
+    "tags": [
+      "pandas",
+      "seaborn",
+      "matplotlib",
+      "countplot",
+      "metrics",
+      "set-1"
+    ],
+    "file": "codes/1.py"
+  },
+  "2": {
+    "name": "Simple Linear Regression and Prediction Evaluation",
+    "description": "Predict marks from study hours using Simple Linear Regression with MAE, RMSE, R2 evaluation, and regression line plot.",
+    "category": "Regression",
+    "language": "python",
+    "tags": [
+      "linear-regression",
+      "sklearn",
+      "mae",
+      "rmse",
+      "r2",
+      "set-2"
+    ],
+    "file": "codes/2.py"
+  },
+  "3": {
+    "name": "Multiple Linear Regression and Residual Analysis",
+    "description": "Predict final marks using multiple features with Multiple Linear Regression, evaluation metrics, residual scatter plot, and histogram.",
+    "category": "Regression",
+    "language": "python",
+    "tags": [
+      "multiple-regression",
+      "sklearn",
+      "residuals",
+      "evaluation",
+      "set-3"
+    ],
+    "file": "codes/3.py"
+  },
+  "4": {
+    "name": "Logistic Regression, Confusion Matrix and ROC-AUC Curve",
+    "description": "Classify breast cancer dataset using Logistic Regression with ConfusionMatrixDisplay and ROC-AUC curve.",
+    "category": "Classification",
+    "language": "python",
+    "tags": [
+      "logistic-regression",
+      "classification",
+      "confusion-matrix",
+      "roc-auc",
+      "sklearn",
+      "set-4"
+    ],
+    "file": "codes/4.py"
+  },
+  "5": {
+    "name": "Decision Tree Classification, Confusion Matrix and ROC-AUC",
+    "description": "Classify HR employee attrition using DecisionTreeClassifier with one-hot encoding, confusion matrix, and ROC-AUC curve.",
+    "category": "Classification",
+    "language": "python",
+    "tags": [
+      "decision-tree",
+      "classification",
+      "confusion-matrix",
+      "roc-auc",
+      "sklearn",
+      "set-5"
+    ],
+    "file": "codes/5.py"
+  },
+  "6": {
+    "name": "Gradient Descent Algorithm",
+    "description": "Implement batch gradient descent from scratch with feature standardization and cost convergence plot on Advertising dataset.",
+    "category": "Optimization",
+    "language": "python",
+    "tags": [
+      "gradient-descent",
+      "optimization",
+      "numpy",
+      "from-scratch",
+      "set-6"
+    ],
+    "file": "codes/6.py"
+  },
+  "7": {
+    "name": "K-Means Clustering (K = 2)",
+    "description": "Cluster Mall Customers dataset into 2 clusters using KMeans and visualize with a scatter plot.",
+    "category": "Clustering",
+    "language": "python",
+    "tags": [
+      "k-means",
+      "clustering",
+      "unsupervised-learning",
+      "sklearn",
+      "set-7"
+    ],
+    "file": "codes/7.py"
+  },
+  "8": {
+    "name": "Hierarchical Clustering",
+    "description": "Perform Agglomerative Hierarchical Clustering with StandardScaler, cluster scatter plot, and Ward linkage dendrogram.",
+    "category": "Clustering",
+    "language": "python",
+    "tags": [
+      "hierarchical-clustering",
+      "agglomerative",
+      "dendrogram",
+      "scipy",
+      "sklearn",
+      "set-8"
+    ],
+    "file": "codes/8.py"
+  },
+  "9": {
+    "name": "Time-Series Forecasting Using ARIMA",
+    "description": "Fit an ARIMA(1, 1, 1) model on AirPassengers dataset, forecast next 12 months, and plot actual vs forecast values.",
+    "category": "Time Series",
+    "language": "python",
+    "tags": [
+      "arima",
+      "time-series",
+      "forecasting",
+      "statsmodels",
+      "set-9"
+    ],
+    "file": "codes/9.py"
+  },
   "201": {
     "name": "Student Performance Analysis",
     "description": "Analyze student performance dataset including gender distribution by department, total marks, grades, and scholarship eligibility.",
